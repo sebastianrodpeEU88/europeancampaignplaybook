@@ -204,13 +204,8 @@ export default function CommunityPage() {
               </li>
               <li>
                 <strong className="text-ink">More topics, more voices.</strong>{' '}
-                <Link
-                  href={routes.event('accessible-communications-part-1-online-17-nov-2026')}
-                  className={linkClass}
-                >
-                  Accessible communications
-                </Link>{' '}
-                with Olivia Lori Iglesias Ucendo of the European Youth Forum,{' '}
+                Accessible communications with Olivia Lori Iglesias Ucendo of the European Youth
+                Forum,{' '}
                 <Link
                   href={routes.event('organising-eu-policy-events-level-1-online-20-oct-2026')}
                   className={linkClass}
